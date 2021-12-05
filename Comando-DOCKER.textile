@@ -1,6 +1,14 @@
-* Remover Imagens
+Docker Infor
+<pre><code>docker info</code></pre>
+
+* Imagens
+<pre><codedocker stats</code></pre>
 Comando para ver a lista de imagens:
 <pre><code>$ docker images –a</code></pre>
+Baixar imagem:
+<pre><code>docker pull nginx</code></pre>
+<pre><code>docker run nginx</code></pre>
+<pre><code>docker run -it -d -p 8080:80 nginx bash</pre>
 Comando para remover uma imagem:
 <pre><code>$ docker image rmi <image_id></code></pre>
 Imagen s Pendentes:
@@ -26,6 +34,12 @@ Parâmetro	Explicação
 Stop e start
 <pre><code>docker container stop meu_python</code></pre>
 <pre><code>docker container start meu_python</code></pre>
+
+Criar imagem de um conteiner 
+Paramos o container com o comando abaixo:
+<pre><code>docker container stop containercriado</code></pre>
+Agora, efetuamos o commit desse container em uma imagem:
+<pre><code>docker container commit containercriado meuubuntu:nginx</code></pre>
 
 * Remover Container
 Comando para ver a lista de container:
