@@ -29,3 +29,12 @@ Remover Volumes e Conteiners:
 Mapeando Volumes
 <pre><code>docker container run -it --rm -v "host:container" python</code></pre>
 
+Verificando a lista de containers:
+
+Parâmetro	Explicação
+-a	Lista todos os containers, inclusive os desligados
+-l	Lista os últimos containers, inclusive os desligados
+-n	Lista os últimos N containers, inclusive os desligados
+-q	Lista apenas os ids dos containers, ótimo para utilização em scripts
+
+
