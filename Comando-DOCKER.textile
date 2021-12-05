@@ -11,6 +11,22 @@ Exemplo:
 <pre><code>docker container run -it --rm --name meu_python python bash</code></pre>
 DOCKER RUN
 <pre><code>docker container run -it --rm -p 80:8080 python</code></pre> 
+Verificando a lista de containers:
+
+Parâmetro	Explicação
+
+-a	Lista todos os containers, inclusive os desligados>
+
+-l	Lista os últimos containers, inclusive os desligados
+
+-n	Lista os últimos N containers, inclusive os desligados
+
+-q	Lista apenas os ids dos containers, ótimo para utilização em scripts
+
+Stop e start
+<pre><code>docker container stop meu_python</code></pre>
+<pre><code>docker container start meu_python</code></pre>
+
 * Remover Container
 Comando para ver a lista de container:
 <pre><code>$ docker container -a</code></pre>
@@ -29,12 +45,5 @@ Remover Volumes e Conteiners:
 Mapeando Volumes
 <pre><code>docker container run -it --rm -v "host:container" python</code></pre>
 
-Verificando a lista de containers:
-
-Parâmetro	Explicação
--a	Lista todos os containers, inclusive os desligados
--l	Lista os últimos containers, inclusive os desligados
--n	Lista os últimos N containers, inclusive os desligados
--q	Lista apenas os ids dos containers, ótimo para utilização em scripts
 
 
