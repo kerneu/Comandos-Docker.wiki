@@ -1,9 +1,0 @@
-Imagens
-Comando para a ver a lista:
-<pre><code>$ docker images –a</code></pre>
-Comando para remover uma imagem:
-<pre><code>$ docker image rmi <image_id></code></pre>
-Imagen s Pendentes:
-<pre><code>$ docker images –f dangling=true</code></pre>
-Para deletar ou remover as imagens pendentes, use:
-<pre><code>$ docker images purge</code></pre>

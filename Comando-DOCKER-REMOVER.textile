@@ -1,0 +1,26 @@
+* Remover Imagens
+Comando para ver a lista de imagens:
+<pre><code>$ docker images –a</code></pre>
+Comando para remover uma imagem:
+<pre><code>$ docker image rmi <image_id></code></pre>
+Imagen s Pendentes:
+<pre><code>$ docker images –f dangling=true</code></pre>
+Para deletar ou remover as imagens pendentes, use:
+<pre><code>$ docker images purge</code></pre>
+
+* Remover Container
+Comando para ver a lista de container:
+<pre><code>$ docker container -a</code></pre>
+Para remover um único container, use o comando abaixo:
+<pre><code>$ docker container rm <container ID></code></pre>
+Remover Container Enquanto Sai de uma Aplicação:
+<pre><code>$ docker run –-rm <container_name></code></pre>
+
+* Remover Volumes
+Lista Volumes:
+<pre><code>$ docker volume ls</code></pre>
+Remover volumes:
+<pre><code>$ docker volume rm <volume_name> <volume_name></code></pre>
+Remover Volumes Pendentes
+<pre><code>$ docker volume ls –f dangling=true</code></pre>
+<pre><code>$ docker volume prune</code></pre>
