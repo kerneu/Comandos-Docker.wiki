@@ -21,6 +21,6 @@ Lista Volumes:
 <pre><code>$ docker volume ls</code></pre>
 Remover volumes:
 <pre><code>$ docker volume rm <volume_name> <volume_name></code></pre>
-Remover Volumes Pendentes
-<pre><code>$ docker volume ls –f dangling=true</code></pre>
-<pre><code>$ docker volume prune</code></pre>
+Remover Volumes e Conteiners:
+<pre><code>$ docker rm -v <container_name></code></pre>
+
