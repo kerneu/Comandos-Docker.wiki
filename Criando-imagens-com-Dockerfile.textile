@@ -1,0 +1,14 @@
+![](https://stack.desenvolvedor.expert/appendix/docker/images/dockerfile.png)
+
+FROM ubuntu:16.04
+
+RUN apt-get update && apt-get install nginx -y
+
+COPY arquivo_teste /tmp/arquivo_teste
+
+CMD bash
+
+
+***
+<pre><code>docker image build -t meuubuntu:nginx_auto .</code></pre>
+Tal comando tem a opção “-t”, serve para informar o nome da imagem a ser criada. No caso, será meuubuntu:nginx_auto e o “.” ao final, informa qual contexto deve ser usado nessa construção de imagem. Todos os arquivos da pasta atual serão enviados para o serviço do docker e apenas eles podem ser usados para manipulações do Dockerfile (exemplo do uso do COPY).
