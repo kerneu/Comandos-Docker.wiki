@@ -7,7 +7,10 @@ Imagen s Pendentes:
 <pre><code>$ docker images –f dangling=true</code></pre>
 Para deletar ou remover as imagens pendentes, use:
 <pre><code>$ docker images purge</code></pre>
-
+Exemplo:
+<pre><code>docker container run -it --rm --name meu_python python bash</code></pre>
+DOCKER RUN
+<pre><code>docker container run -it --rm -p 80:8080 python</code></pre> 
 * Remover Container
 Comando para ver a lista de container:
 <pre><code>$ docker container -a</code></pre>
@@ -23,4 +26,6 @@ Remover volumes:
 <pre><code>$ docker volume rm <volume_name> <volume_name></code></pre>
 Remover Volumes e Conteiners:
 <pre><code>$ docker rm -v <container_name></code></pre>
+Mapeando Volumes
+<pre><code>docker container run -it --rm -v "host:container" python</code></pre>
 
